@@ -1,0 +1,13 @@
+{
+  "appId": "com.shmuel.smartchef",
+  "appName": "מטבח חכם",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https", "cleartext": false },
+  "android": { "allowMixedContent": false, "backgroundColor": "#f4f7fb" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#f4f7fb" },
+    "LocalNotifications": { "smallIcon": "ic_stat_icon", "iconColor": "#3b82f6" },
+    "PushNotifications": { "presentationOptions": ["badge", "sound", "alert"] }
+  }
+}
