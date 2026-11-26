@@ -7,14 +7,14 @@
     "scheme": "smartchef",
     "userInterfaceStyle": "automatic",
     "extra": { "eas": { "projectId": "REPLACE_WITH_EAS_PROJECT_ID" } },
-    "ios": { "bundleIdentifier": "com.shmuel.smartchef", "buildNumber": "1", "supportsTablet": false,
+    "ios": { "bundleIdentifier": "com.shmulik.kitchensmart", "buildNumber": "1", "supportsTablet": false,
       "infoPlist": {
         "NSCameraUsageDescription": "הגישה למצלמה משמשת לסריקת קבלות ולצילום מתכונים.",
         "NSPhotoLibraryUsageDescription": "הגישה לגלריה משמשת לייבוא תמונות וסרטוני מתכונים.",
         "NSMicrophoneUsageDescription": "הגישה למיקרופון משמשת לעדכון מלאי בקול."
       } },
     "android": {
-      "package": "com.shmuel.smartchef",
+      "package": "com.shmulik.kitchensmart",
       "versionCode": 1,
       "permissions": [
         "android.permission.CAMERA",

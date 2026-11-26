@@ -30,7 +30,7 @@ Files: `index.html` (the whole app), `sw.js` + `manifest.webmanifest` + icons (P
 - Rebuild from source with `python3 work/build_prod.py` (needs Node + esbuild + tailwindcss 3.4).
 
 ## קבצי פריסה לחנויות (app.json / eas.json)
-- `app.json`: חבילה com.shmuel.smartchef, גרסה 1.0.0, versionCode 1, הרשאות אנדרואיד: מצלמה, מדיה/אחסון, הקלטת אודיו (+ התראות).
+- `app.json`: חבילה com.shmulik.kitchensmart, גרסה 1.0.0, versionCode 1, הרשאות אנדרואיד: מצלמה, מדיה/אחסון, הקלטת אודיו (+ התראות).
 - `eas.json`: פרופילים preview (APK) ו-production (AAB). פקודות: `eas build -p android --profile preview` / `--profile production`.
 - `.env.example` / `.env.template`: תבנית מפתחות; העתיקו ל-`.env` ואל תעלו אותו ל-git.
 - שימו לב: האפליקציה הנוכחית היא PWA (קבצים סטטיים). EAS בונה פרויקט Expo/React Native, ולכן לפני build צריך להקיף את האפליקציה בפרויקט Expo (WebView) או לעבור ל-Capacitor. הקבצים כאן הם התצורה המוכנה לשלב הזה.
