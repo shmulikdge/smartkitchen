@@ -56,5 +56,18 @@
 .pl-ctx{display:flex;flex-direction:column;gap:2px;padding:8px 12px;margin-bottom:8px;border-radius:14px;background:rgba(245,158,11,.16);font-size:14px;line-height:1.5}.pl-ctx small{color:var(--muted)}
 .pl-kid{display:inline-flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;border-radius:999px;background:rgba(120,130,150,.14)}.pl-kid button{min-width:36px;min-height:36px;border:0;background:transparent;color:inherit;cursor:pointer}
 .pl-kids{display:flex;flex-direction:column;gap:10px}.pl-kr{padding:4px 0;font-size:14px}
+
+.xs{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:48px;padding:6px 14px;margin:0 0 8px;border-radius:16px;border:1px solid rgba(239,68,68,.35);background:rgba(239,68,68,.12);color:inherit;font:inherit;font-size:14px;cursor:pointer;text-align:start}
+.xs-n{color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.gr-card{margin:0 0 8px}.dot0{min-width:10px!important;width:10px;height:10px!important;padding:0!important;font-size:0!important}
+
+.book{position:relative;display:flex;width:100%;min-height:150px;margin:6px 0 12px;padding:0;border:0;border-radius:6px 18px 18px 6px;color:#f8e7b9;font:inherit;text-align:center;cursor:pointer;background:linear-gradient(135deg,#7f1d1d,#5b1212 55%,#3f0b0b);box-shadow:0 14px 28px rgba(63,11,11,.45),0 2px 0 rgba(255,255,255,.12) inset;transition:transform .25s,box-shadow .25s}
+.book:hover,.book:focus-visible{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 20px 34px rgba(63,11,11,.5),0 2px 0 rgba(255,255,255,.12) inset}.book:active{transform:scale(.985)}
+.book-spine{flex:none;width:22px;border-radius:6px 0 0 6px;background:repeating-linear-gradient(180deg,rgba(0,0,0,.22) 0 2px,transparent 2px 14px),linear-gradient(90deg,#3f0b0b,#7f1d1d 60%,#9b2c2c);box-shadow:inset -3px 0 4px rgba(0,0,0,.35)}
+.book-face{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px 14px;margin:10px;border:1.5px solid rgba(248,231,185,.55);border-radius:10px;background:radial-gradient(120% 90% at 50% 0%,rgba(255,255,255,.1),transparent 60%)}
+.book-orn{font-size:26px;color:#f3c969;line-height:1}.book-t{font-family:var(--font-d);font-size:24px;color:#f3c969;text-shadow:0 1px 0 rgba(0,0,0,.5),0 0 12px rgba(243,201,105,.25)}.book-s{font-size:13px;opacity:.9}.book-go{margin-top:2px;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:rgba(243,201,105,.18)}
+.book-open{animation:bookopen .45s cubic-bezier(.2,.8,.2,1) both;transform-origin:100% 50%}.book-close{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0 0 8px;padding:0 14px;border-radius:999px;border:1px solid rgba(120,130,150,.35);background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+@keyframes bookopen{from{opacity:0;transform:perspective(900px) rotateY(-28deg) scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.book-open{animation:none}.book{transition:none}}
 @keyframes tmPulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}50%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
 @media(prefers-reduced-motion:reduce){.tm-card.ring,.tm-chip.ring{animation:none}.tm-ring circle{transition:none!important}}
