@@ -1,6 +1,6 @@
 /* KitchenSmart service worker: app-shell cache + offline fallback. Bump V when you ship a new index.html. */
-const V = 'ks-305722786d';
-const SHELL = ["./", "index.html", "manifest.webmanifest", "manifest.json", "icon.svg", "icon-192.png", "icon-512.png", "assets/app.4450fa40c7.css", "assets/app.840f6996cc.js", "assets/react-18.3.1.js", "assets/react-dom-18.3.1.js", "assets/rubik-hebrew.197b6dbe5c.woff2", "assets/rubik-latin.691cd1d9b4.woff2", "assets/assistant-hebrew.f9805e7a16.woff2", "assets/assistant-latin.26b77cc317.woff2"];
+const V = 'ks-26a0fc199a';
+const SHELL = ["./", "index.html", "manifest.webmanifest", "manifest.json", "icon.svg", "icon-192.png", "icon-512.png", "assets/app.ad9a5fb15f.css", "assets/app.7cc18c249e.js", "assets/react-18.3.1.js", "assets/react-dom-18.3.1.js", "assets/rubik-hebrew.197b6dbe5c.woff2", "assets/rubik-latin.691cd1d9b4.woff2", "assets/assistant-hebrew.f9805e7a16.woff2", "assets/assistant-latin.26b77cc317.woff2"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
