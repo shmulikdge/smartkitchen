@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><rect width="512" height="512" fill="url(#g)"/><rect x="152" y="80" width="208" height="352" rx="40" fill="#dbeafe"/><rect x="164" y="92" width="184" height="328" rx="30" fill="#2563eb" opacity=".16"/><path d="M152 224h208" stroke="#1d4ed8" stroke-width="12"/><path d="M312 128v48M312 264v64" stroke="#1d4ed8" stroke-width="22" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ManiSave">
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BB0FF"/><stop offset="1" stop-color="#1F6FE5"/></linearGradient></defs>
+<rect width="512" height="512" fill="#EEF4FF"/>
+<g transform="translate(26 0)">
+<rect x="196" y="92" width="168" height="108" rx="14" fill="#0B2A6B"/>
+<rect x="196" y="212" width="168" height="208" rx="14" fill="#0B2A6B"/>
+<path d="M92 116 L174 92 V420 L92 400 Z" fill="#0B2A6B"/>
+<ellipse cx="272" cy="316" rx="48" ry="84" fill="url(#b)" stroke="#fff" stroke-width="8"/>
+<g fill="#D6EAFF" stroke="#fff" stroke-width="3">
+<ellipse cx="272" cy="276" rx="27" ry="9" transform="rotate(-28 272 276)"/>
+<ellipse cx="272" cy="316" rx="29" ry="9" transform="rotate(-28 272 316)"/>
+<ellipse cx="272" cy="356" rx="27" ry="9" transform="rotate(-28 272 356)"/></g></g></svg>
